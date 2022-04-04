@@ -1,1 +1,1 @@
-Welcome to the PWA---Quotes wiki!
+Lees meer over de presentaties van deze web-app
