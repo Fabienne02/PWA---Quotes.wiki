@@ -1,0 +1,2 @@
+- [Critical render path](https://github.com/Fabienne02/PWA---Quotes/wiki/Critical-render-path)
+- [Lighthouse](https://github.com/Fabienne02/PWA---Quotes/wiki/Lighthouse)
