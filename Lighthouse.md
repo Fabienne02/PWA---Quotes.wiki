@@ -1,4 +1,4 @@
-**Alle testen zijn uitgevoert op slow 3G**
+**Alle testen zijn uitgevoert op slow 3G** <br>
 Voordat ik begon met optimaliseren heb ik een lighthouse test uitgevoerd. In deze bron is te zien dat de performance erg hoog licht. Hierbij reflecteert lighthouse een kleine delay in het inladen door het font(240ms)
 
 
