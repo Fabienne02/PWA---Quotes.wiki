@@ -1,3 +1,4 @@
+**Alle testen zijn uitgevoert op slow 3G** <br>
 Voordat ik begon met optimaliseren heb ik een render path test gedaan, Hier is te zien dat de pagina vanaf 1ms, al ingeladen word vanaf de cache. De totale load time is 290ms. 
 
 
