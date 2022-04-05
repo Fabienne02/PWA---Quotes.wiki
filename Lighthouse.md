@@ -17,6 +17,10 @@ in het eindreultaat zie je ook dat de critical paint in laad op 0,4S en hij de p
 
 ![lighthouse V3-2](https://github.com/Fabienne02/PWA---Quotes/blob/main/assets/lighthousev3-2.jpg)
 
+Tenslotte heb ik de best practise uitkomsten van lighthouse toegevoegt met als eindresultaat:
+
+![lighthouse V3-2](https://github.com/Fabienne02/PWA---Quotes/blob/main/assets/lighthousev4.jpg)
+
 
 
 
